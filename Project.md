@@ -2,3 +2,12 @@
 
 In 100 to 200 words, describe how the API will be used in the project.
 
+
+In order to address the issue of information about various restaurants being unavailable for the general public, we introduce Kelp, a website for widely distributing restaurant information as well as respective user/critic ratings. 
+
+
+
+businesses
+users
+ratings
+reviews
