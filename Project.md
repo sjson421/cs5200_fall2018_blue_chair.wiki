@@ -1,1 +1,78 @@
-###Problem Statement
+# Description
+## Problem Statement
+There are millions of restaurants all around the world having different cuisine, having numerous reviews spread around the internet. Filtering through all this oceans and clutter of restaurants and reviews from different websites is quite a cumbersome task. There needs to be a platform which makes this task easy and fun to do.
+## Proposed Solution
+A web application which acts as a social platform for all the food lovers all around the world to search, browse, follow other users, get verified reviews of critics and create their own favourites list to go back to! There are a subset of users, critics who work for an organization and provide with the official reviews for the restaurants based on their expertise. Another subset of users which are owners are basically people who own the restaurants and claim a listing of restaurant as their own. The pre existing data that is possible to obtain such as restaurants, reviews, its location, etc. would be taken from the rich external database and API of Yelp Fusion.
+## Potential Domain Objects
+### 1. Restaurants
+A restaurant is an object which contains the restaurant id, its name, rating, review_count etc.
+### 2. Reviews
+The review would consist of the name of the reviewer and the text containing the review of the restaurant being reveiwed.
+### 3. Favourites
+Favourites is a collection of the restaurants the user likes and would like to refer back to them. A registered user is able to create his own favourites list.
+
+## Potential Human Users
+### 1. Registered User
+A registered user is a human user who has an account registered with our website and is logged in while browsing through it. A registered user has the ability to add restaurants to a list of favourites. He can also write reviews for the restaurants but these would not be verified as for the critic reviews. Members have access to their profiles, where they can change their password, and profile information. 
+### 2. Owner
+An owner is a human user who is also a member of the website. He can claim a restaurant as his own and perform CRUD operations for the restaurant he claims. Although he wouldn't be able to edit or delete the reviews his restaurant has received. The owner may also endorse other owners while also have the capability to follow critics. The owner user can search for all the restaurants too though.
+### 3. Critic
+A critic is a human user who is also a member of the website. He is associated to a company and all his reviews would have the company name too thus providing verification of his reviews. His reviews would look different than that of the registered user and would be placed higher up top in reviews section which would be done from the front end. The critic has the ability to endorse other owners and follow other critics.
+
+## User Goals
+### 1. Registered User
+	1. A registered user can write reviews and edit them.
+	2. A registered user can add restaurants to a favourites list.
+	3. A registered user can follow critics and other users.
+### 2. Critic
+	1. A reviewer can endorse the other owners.
+	2. A reviewer can follow other critics.
+	3. A reviewer can write a detailed review of a restaurant.
+### 3. Owner
+	1. An owner can claim a restaurant as his own.
+	2. An owner can perform CRUD operations on the restaurant he has claimed.
+	3. An owner can also endorse other owners.
+	4. An owner can follow critics.
+
+## User to User Relations
+### 1. Registered User
+	1. A registered user can follow critics and other users.
+### 2. Critic
+	1. A reviewer can endorse the other owners.
+	2. A reviewer can follow other critics.
+### 3. Owner
+	1. An owner can also endorse other owners.
+	2. An owner can follow critics.
+
+## User to Domain Object Relations
+### 1. Registered User
+	1. A registered user can add Restaurants to favourties.
+	2. A registered user can create favourites.
+	3. A registered user can perform CRUD operations on his reviews.
+	4. A registered user can see others' reviews.
+### 2. Critic
+	1. A critic can perform CRUD operations on his own reviews.
+	2. A critic can view other reviews.
+	3. A critic can search for restaurants.
+### 3. Owner
+	1. An owner can perform CRUD operations on his own restaurants.
+	2. An owner can read the reviews given to his own restaurants.
+
+## Domain Object to Domain Object Relations
+### 1. Restaurant
+	1. A restaurant can have multiple reviews.
+	2. A restaurant can belong to a list of favourites.
+### 2. Reviews
+	1. A review can be written for a restaurant.
+	2. A review can be written for a favourites list.
+### 3. Favourites
+	1. A favourites list consists of multiple restaurants.
+	2. A favourites list can consist of multiple reviews.
+
+
+### Yelp Fusion API
+## Yelp fusion API provides the endpoints for fetching businesses and reviews. Planned Usages
+	1. For fetching the initial data of about 2000 restaurants and their reviews.
+	2. For searching of the restaurant based on location, keyword, phone number.
+	3. For retrieving the top restaurants based on the ratings or location.
+	4. For providing autocomplete suggestions for restaurants.
