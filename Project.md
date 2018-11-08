@@ -71,8 +71,4 @@ A critic is a human user who is also a member of the website. He is associated t
 
 
 ## Yelp Fusion API
-### Yelp fusion API provides the endpoints for fetching businesses and reviews. Planned Usages
-	1. For fetching the initial data of about 2000 restaurants and their reviews.
-	2. For searching of the restaurant based on location, keyword, phone number.
-	3. For retrieving the top restaurants based on the ratings or location.
-	4. For providing autocomplete suggestions for restaurants.
+### The Yelp Fusion API is perfect for our particular project because it provides much of the functionality that a restaurant reviewing application would need. Yelp fusion API provides the endpoints for fetching businesses and reviews. The Yelp Fusion API will be able to fetch the initial data of about 2,000 restaurants and their reviews from Yelp's database. It also provides functionality for searching for restaurants based on location, keyword, and phone number. If desired, we can also retrieve top restaurants based on ratings or location. The API also provides autocomplete suggestions for restaurants.
