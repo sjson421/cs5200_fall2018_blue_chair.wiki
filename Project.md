@@ -70,8 +70,8 @@ A critic is a human user who is also a member of the website. He is associated t
 	2. A favourites list can consist of multiple reviews.
 
 
-### Yelp Fusion API
-## Yelp fusion API provides the endpoints for fetching businesses and reviews. Planned Usages
+## Yelp Fusion API
+### Yelp fusion API provides the endpoints for fetching businesses and reviews. Planned Usages
 	1. For fetching the initial data of about 2000 restaurants and their reviews.
 	2. For searching of the restaurant based on location, keyword, phone number.
 	3. For retrieving the top restaurants based on the ratings or location.
