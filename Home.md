@@ -4,14 +4,16 @@ Welcome to the cs5200_fall2018_blue_chair wiki!
 The project is deployed on the following URL: 
 project NOTE: Use chrome or firefox to test the app online.
 
+Website URL: http://restofinder.rishabmalik.info/
 YouTube video URL: 
 
 To run on localhost follow these steps:
+1. Keep the port 5000 free in order to run the app.
+2. Clone this repository in any folder.
+3. npm install in Restofinder for any required modules.
+4. In every service, replace restofinder.rishabmalik.info with localhost:5000
+5. In RestoFinder, run "node server.js"
+6. Type in localhost:5000 in any web browser.
 
-Keep the port 5000 free in order to run the app.
-Clone this repository in any folder.
-Run 'npm install' in terminal or command prompt.
-Run the command 'npm run server'
-If the app does not open automatically in the browser window then 
-For testing follow the 'Testing' page on the wiki.
+For testing, follow the 'Testing' page on the wiki.
 To get a general idea about the app watch the YouTube video.
