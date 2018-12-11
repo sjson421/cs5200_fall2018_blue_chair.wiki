@@ -8,16 +8,16 @@ A web application which acts as a social platform for all the food lovers all ar
 A restaurant is an object which contains the restaurant id, its name, rating, review_count etc.
 ### 2. Reviews
 The review would consist of the name of the reviewer and the text containing the review of the restaurant being reveiwed.
-### 3. Favourites
-Favourites is a collection of the restaurants the user likes and would like to refer back to them. A registered user is able to create his own favourites list.
+### 3. Favorites
+Favourites is a collection of the restaurants the user likes and would like to refer back to them. A registered user is able to create his own favorites list.
 
 ## Potential Human Users
 ### 1. Registered User
-A registered user is a human user who has an account registered with our website and is logged in while browsing through it. A registered user has the ability to add restaurants to a list of favourites. He can also write reviews for the restaurants but these would not be verified as for the critic reviews. Members have access to their profiles, where they can change their password, and profile information. 
+A registered user is a human user who has an account registered with our website and is logged in while browsing through it. A registered user has the ability to add restaurants to a list of favorites. He can also write reviews for the restaurants but these would not be verified as for the critic reviews. Members have access to their profiles, where they can change their profile information. A registered user can follow another registered user and also a critic.
 ### 2. Owner
-An owner is a human user who is also a member of the website. He can claim a restaurant as his own and perform CRUD operations for the restaurant he claims. Although he wouldn't be able to edit or delete the reviews his restaurant has received. The owner may also endorse other owners while also have the capability to follow critics. The owner user can search for all the restaurants too though.
+An owner is a human user who is also a member of the website. He can claim a restaurant as his own. Although he wouldn't be able to edit or delete the reviews his restaurant has received. The owner may also endorse other owners while also have the capability to follow critics. The owner user can search for all the restaurants too though. The owner can list events for his restaurant.
 ### 3. Critic
-A critic is a human user who is also a member of the website. He is associated to a company and all his reviews would have the company name too thus providing verification of his reviews. His reviews would look different than that of the registered user and would be placed higher up top in reviews section which would be done from the front end. The critic has the ability to endorse other owners and follow other critics.
+A critic is a human user who is also a member of the website. He is associated to a company and all his reviews would have the company name too thus providing verification of his reviews. His reviews would look different than that of the registered user and would be placed higher up top in reviews section which would be done from the front end. The critic has the ability to endorse other owners and follow other critics. 
 
 ## User Goals
 ### 1. Registered User
