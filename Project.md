@@ -2,14 +2,16 @@
 ## Problem Statement
 There are millions of restaurants all around the world having different cuisine, having numerous reviews spread around the internet. Filtering through all this oceans and clutter of restaurants and reviews from different websites is quite a cumbersome task. There needs to be a platform which makes this task easy and fun to do.
 ## Proposed Solution
-A web application which acts as a social platform for all the food lovers all around the world to search, browse, follow other users, get verified reviews of critics and create their own favourites list to go back to! There are a subset of users, critics who work for an organization and provide with the official reviews for the restaurants based on their expertise. Another subset of users which are owners are basically people who own the restaurants and claim a listing of restaurant as their own. The pre existing data that is possible to obtain such as restaurants, reviews, its location, etc. would be taken from the rich external database and API of Yelp Fusion.
+A web application which acts as a social platform for all the food lovers all around the world to search, browse, follow other users, get verified reviews of critics and create their own favourites list to go back to! There are a subset of users, critics who work for an organization and provide with the official reviews for the restaurants based on their expertise. Another subset of users which are owners are basically people who own the restaurants and claim a listing of restaurant as their own. There are also  The pre existing data that is possible to obtain such as restaurants, reviews, its location, etc. would be taken from the rich external database and API of Yelp Fusion.
 ## Potential Domain Objects
 ### 1. Restaurants
 A restaurant is an object which contains the restaurant id, its name, rating, review_count etc.
 ### 2. Reviews
 The review would consist of the name of the reviewer and the text containing the review of the restaurant being reveiwed.
-### 3. Favorites
-Favourites is a collection of the restaurants the user likes and would like to refer back to them. A registered user is able to create his own favorites list.
+### 3.Events
+The events are created by an owner for the restaurant he owns. The event consists of a start time, end time, date, description, and ages.
+### 4.Advertisements
+The advertisements are created by an advertiser which are featured on the homepage. The advertisements consist of text, posted on, image_url, and url.
 
 ## Potential Human Users
 ### 1. Registered User
