@@ -6,7 +6,7 @@ project NOTE: Use chrome or firefox to test the app online.
 
 Website URL: http://restofinder.rishabmalik.info/
 
-YouTube video URL: 
+YouTube video URL: [https://www.youtube.com/watch?v=pTV2SE3GQOE&feature=youtu.be](https://www.youtube.com/watch?v=pTV2SE3GQOE&feature=youtu.be)
 
 To run on localhost follow these steps:
 
