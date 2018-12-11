@@ -17,7 +17,7 @@
 3. Click on a particular restaurant to view its details.
 
 **A user views all domain objects related to the user**
-1. Log in from the header as bob(bob) who is a registered user.
+1. Log in from the header as bob(bob) who is an advertiser.
 2. Click on the "Profile" tab on the header.
 3. The page will display all advertisements managed by bob.
 
