@@ -36,6 +36,7 @@
 7. Delete option can be seen on the review. (DELETE)
 
 **A domain object related to another domain object**
+
 0. RESTAURANT AND REVIEWS ARE DOMAIN OBJECTS
 1. Log in to website as charlie (charlie/charlie)
 2. Search for a restaurant through the restaurant search bar ('oyster' term returns restaurants with oyster term in their name)
