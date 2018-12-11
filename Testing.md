@@ -63,7 +63,7 @@
 2. Go to the admin page by clicking on the Admin tab on the header. 
 3. Click on the "View Users and Favorites" Button. 
 4. To update a user, click on the Update button in the table.
-5. In the update-user page, change the desired fields (already populated with existing field values) and click submit to update the user.
+5. In the update-user page, change the desired fields (already populated with existing field values) and click submit to update the user. Perhaps update the user's phone number to 1234561234.
 
 **An admin removes a user**
 1. Log in as admin using username: admin and password: admin. 
