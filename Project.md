@@ -37,10 +37,10 @@ An advertiser is also a human user who is a member of the website. He is associa
 	3. An owner can also endorse other owners.
 	4. An owner can follow critics.
 ### 4. Advertiser
-1. An advertiser can create an advertisement on the website.
-2. An advertiser can update his advertisement.
-3. An advertiser can delete his advertisement.
-4. An advertiser can retrieve his advertisement.
+        1. An advertiser can create an advertisement on the website.
+        2. An advertiser can update his advertisement.
+        3. An advertiser can delete his advertisement.
+        4. An advertiser can retrieve his advertisement.
       
 
 ## User to User Relations
