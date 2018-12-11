@@ -9,6 +9,8 @@ Website URL: http://restofinder.rishabmalik.info/
 YouTube video URL: 
 
 To run on localhost follow these steps:
+
+0. **TURN OFF ADBLOCKER**
 1. Keep the port 5000 free in order to run the app.
 2. Clone this repository in any folder.
 3. npm install in Restofinder for any required modules.
