@@ -50,7 +50,7 @@
 2. Go to the admin page by clicking on the Admin tab on the header. 
 3. Click on the "View Users and Favorites" Button. 
 4. To create, click on the Create User button.
-4 In the register page, fill in the desired fields and click submit to create a user with those fields.
+5. In the register page, fill in the desired fields and click submit to create a user with those fields.
 
 **An admin lists all users**
 1. Log in as admin using username: admin and password: admin. 
