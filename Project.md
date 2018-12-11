@@ -17,22 +17,31 @@ A registered user is a human user who has an account registered with our website
 ### 2. Owner
 An owner is a human user who is also a member of the website. He can claim a restaurant as his own. Although he wouldn't be able to edit or delete the reviews his restaurant has received. The owner may also endorse other owners while also have the capability to follow critics. The owner user can search for all the restaurants too though. The owner can list events for his restaurant.
 ### 3. Critic
-A critic is a human user who is also a member of the website. He is associated to a company and all his reviews would have the company name too thus providing verification of his reviews. His reviews would look different than that of the registered user and would be placed higher up top in reviews section which would be done from the front end. The critic has the ability to endorse other owners and follow other critics. 
+A critic is a human user who is also a member of the website. He is associated with a company and all his reviews would have the company name too thus providing verification of his reviews. His reviews would look different than that of the registered user and would be placed higher up top in reviews section which would be done from the front end. The critic has the ability to endorse other owners and follow other critics. 
+
+### 4. Advertiser
+An advertiser is also a human user who is a member of the website. He is associated with a company and has a position in it. The advertiser needs to provide his credit card payment information while registering on the website before he can start posting his advertisements onto the site. He has the ability to post multiple advertisements on the site which would be featured on the homepage!
 
 ## User Goals
 ### 1. Registered User
 	1. A registered user can write reviews and edit them.
-	2. A registered user can add restaurants to a favourites list.
-	3. A registered user can follow critics and other users.
+	2. A registered user can add restaurants to a favorites list.
+	3. A registered user can follow critics and other registered users.
 ### 2. Critic
 	1. A reviewer can endorse the other owners.
 	2. A reviewer can follow other critics.
 	3. A reviewer can write a detailed review of a restaurant.
 ### 3. Owner
 	1. An owner can claim a restaurant as his own.
-	2. An owner can perform CRUD operations on the restaurant he has claimed.
+	2. An owner can create events for his restaurant.
 	3. An owner can also endorse other owners.
 	4. An owner can follow critics.
+### 4. Advertiser
+        1. An advertiser can create an advertisement on the website.
+        2. An advertiser can update his advertisement.
+        3. An advertiser can delete his advertisement.
+        4. An advertiser can retrieve his advertisement.
+      
 
 ## User to User Relations
 ### 1. Registered User
@@ -46,8 +55,8 @@ A critic is a human user who is also a member of the website. He is associated t
 
 ## User to Domain Object Relations
 ### 1. Registered User
-	1. A registered user can add Restaurants to favourties.
-	2. A registered user can create favourites.
+	1. A registered user can add Restaurants to favorites.
+	2. A registered user can create favorites.
 	3. A registered user can perform CRUD operations on his reviews.
 	4. A registered user can see others' reviews.
 ### 2. Critic
@@ -55,19 +64,24 @@ A critic is a human user who is also a member of the website. He is associated t
 	2. A critic can view other reviews.
 	3. A critic can search for restaurants.
 ### 3. Owner
-	1. An owner can perform CRUD operations on his own restaurants.
+	1. An owner can claim a restaurant as his own.
 	2. An owner can read the reviews given to his own restaurants.
+        3. An owner can perform CRUD operations on his Events.
+
+### 4. Advertiser
+        1. An advertiser can perform CRUD operations on advertisements.
 
 ## Domain Object to Domain Object Relations
 ### 1. Restaurant
 	1. A restaurant can have multiple reviews.
-	2. A restaurant can belong to a list of favourites.
+	2. A restaurant can belong to a list of favorites.
+ 
 ### 2. Reviews
 	1. A review can be written for a restaurant.
-	2. A review can be written for a favourites list.
-### 3. Favourites
-	1. A favourites list consists of multiple restaurants.
-	2. A favourites list can consist of multiple reviews.
+
+### 3. Events
+        1. An event is related to a restaurant.
+       
 
 
 ## Yelp Fusion API
